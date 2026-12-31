@@ -220,6 +220,9 @@ def test_subtitles_measure_width_and_brand(tmp_path):
 
 
 def test_reel_failure_does_not_fall_back_to_image(monkeypatch,tmp_path):
+    # Exercise the current renderer path explicitly; the production config may
+    # select the legacy renderer, which intentionally does not call narrate().
+    monkeypatch.setattr(pipeline,'config',lambda:{'timezone':'Africa/Nairobi','reel_renderer':'current'})
     monkeypatch.setattr(pipeline,'ROOT',tmp_path)
     monkeypatch.setattr(pipeline,'choose',lambda *a:{'content':'A complete test story','category':'test'})
     monkeypatch.setattr(pipeline,'narrate',Mock(side_effect=RuntimeError('No narration')))
