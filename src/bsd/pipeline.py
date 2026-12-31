@@ -36,9 +36,29 @@ def image_post(slot, history, folder):
         return result
     items=agent._load_category(category)
     previous=set(agent.state.get('posted',{}).get(category,[]))
-    seen={digest(h.get('content','')) for h in history}
-    indices=[i for i in range(len(items)) if i not in previous and digest(items[i]) not in seen]
-    if not indices: raise RuntimeError('Image library exhausted; no automatic reset')
+    # Duplicate protection is category-scoped and bounded. A lifetime history
+    # check eventually makes a finite library unusable even when old posts are
+    # no longer recent enough to matter to the audience.
+    category_history=[h for h in history
+                      if h.get('category')==category and h.get('content')]
+    recent_history=category_history[-30:]
+    recent_seen={digest(h['content']) for h in recent_history}
+
+    # First prefer items that are both unposted in the local inventory and not
+    # present in the recent category history.
+    indices=[i for i in range(len(items))
+             if i not in previous and digest(items[i]) not in recent_seen]
+
+    # Once the local inventory has been traversed, rotate it without deleting
+    # or rewriting durable publishing history. Older items become eligible
+    # again, while the recent duplicate window remains protected.
+    if not indices:
+        indices=[i for i in range(len(items)) if digest(items[i]) not in recent_seen]
+    if not indices:
+        raise RuntimeError(
+            f"Image library exhausted for {category}: all {len(items)} items "
+            f"appear in the last {len(recent_history)} category posts"
+        )
     i=random.choice(indices)
     return {'slot':slot,'category':category,'content':items[i],'content_index':i,
             'visual_theme':agent._pick_visual_theme(category,items[i])}
