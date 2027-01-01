@@ -874,7 +874,28 @@
       "movie": "The Soloist",
       "year": 2009,
       "source_url": "https://en.wikiquote.org/wiki/The_Soloist"
+    },
+    {
+      "text": "My life is full because I know I am loved.",
+      "speaker": "John Merrick",
+      "movie": "The Elephant Man",
+      "year": 1980,
+      "source_url": "https://en.wikiquote.org/wiki/The_Elephant_Man_(film)"
+    },
+    {
+      "text": "An equation has no meaning to me unless it expresses a thought of God.",
+      "speaker": "S. Ramanujan",
+      "movie": "The Man Who Knew Infinity",
+      "year": 2015,
+      "source_url": "https://en.wikiquote.org/wiki/The_Man_Who_Knew_Infinity"
+    },
+    {
+      "text": "Forget everything else, and just say it to me, as a friend.",
+      "speaker": "Lionel Logue",
+      "movie": "The King's Speech",
+      "year": 2010,
+      "source_url": "https://en.wikiquote.org/wiki/The_King%27s_Speech"
     }
   ],
-  "total": 125
+  "total": 128
 }
