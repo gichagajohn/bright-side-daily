@@ -1077,7 +1077,28 @@
       "movie": "The Last Emperor",
       "year": 1987,
       "source_url": "https://en.wikiquote.org/wiki/The_Last_Emperor"
+    },
+    {
+      "text": "There's one thing we could try. Trust me.",
+      "speaker": "Peppy Miller",
+      "movie": "The Artist",
+      "year": 2011,
+      "source_url": "https://en.wikiquote.org/wiki/The_Artist_(film)"
+    },
+    {
+      "text": "I'm not a miracle worker, I'm a janitor.",
+      "speaker": "Michael Clayton",
+      "movie": "Michael Clayton",
+      "year": 2007,
+      "source_url": "https://en.wikiquote.org/wiki/Michael_Clayton"
+    },
+    {
+      "text": "Someone who doesn't know you.",
+      "speaker": "Owen",
+      "movie": "The Way, Way Back",
+      "year": 2013,
+      "source_url": "https://en.wikiquote.org/wiki/The_Way,_Way_Back"
     }
   ],
-  "total": 154
+  "total": 157
 }
