@@ -8,6 +8,8 @@ class RollbackTests(unittest.TestCase):
     def test_delayed_cron_keeps_slot(self):
         self.assertEqual(slot_for('0 5 * * *'),'morning_motivation')
         self.assertEqual(slot_for('0 10 * * *'),'midday_encouragement')
+        self.assertEqual(slot_for('0 11 * * *'),'movie_wisdom')
+        self.assertEqual(slot_for('0 17 * * *'),'cinematic_reflections')
     def test_unknown_cron_rejected(self):
         with self.assertRaises(ValueError): slot_for('0,30 * * * *')
     def test_config_matches_crons(self):
