@@ -503,7 +503,77 @@
       "movie": "The Truman Show",
       "year": 1998,
       "source_url": "https://en.wikiquote.org/wiki/The_Truman_Show"
+    },
+    {
+      "text": "Forgiveness liberates the soul. It removes fear.",
+      "speaker": "Nelson Mandela",
+      "movie": "Invictus",
+      "year": 2009,
+      "source_url": "https://en.wikiquote.org/wiki/Invictus_(film)"
+    },
+    {
+      "text": "You are all connected. One act can one day affect all.",
+      "speaker": "Opening Narration",
+      "movie": "Lady in the Water",
+      "year": 2006,
+      "source_url": "https://en.wikiquote.org/wiki/Lady_in_the_Water"
+    },
+    {
+      "text": "Can anybody be happy if they aren't free?",
+      "speaker": "Belle",
+      "movie": "Beauty and the Beast",
+      "year": 2017,
+      "source_url": "https://en.wikiquote.org/wiki/Beauty_and_the_Beast_(2017_film)"
+    },
+    {
+      "text": "Never give up, and good luck will find you.",
+      "speaker": "Falkor",
+      "movie": "The NeverEnding Story",
+      "year": 1984,
+      "source_url": "https://en.wikiquote.org/wiki/The_NeverEnding_Story_(film)"
+    },
+    {
+      "text": "My job was to give them faith in their own voice.",
+      "speaker": "Lionel Logue",
+      "movie": "The King's Speech",
+      "year": 2010,
+      "source_url": "https://en.wikiquote.org/wiki/The_King%27s_Speech"
+    },
+    {
+      "text": "You just begin. You do the math. You solve one problem.",
+      "speaker": "Mark Watney",
+      "movie": "The Martian",
+      "year": 2015,
+      "source_url": "https://en.wikiquote.org/wiki/The_Martian_(film)"
+    },
+    {
+      "text": "We get to the peak together, or we don't get there at all.",
+      "speaker": "Al Harrison",
+      "movie": "Hidden Figures",
+      "year": 2016,
+      "source_url": "https://en.wikiquote.org/wiki/Hidden_Figures"
+    },
+    {
+      "text": "Sometimes it is the people no one imagines anything of who do the things no one can imagine.",
+      "speaker": "Alan Turing",
+      "movie": "The Imitation Game",
+      "year": 2014,
+      "source_url": "https://en.wikiquote.org/wiki/The_Imitation_Game"
+    },
+    {
+      "text": "The impulse to simply soldier on.",
+      "speaker": "Geoffrey Chaucer",
+      "movie": "A Knight's Tale",
+      "year": 2001,
+      "source_url": "https://en.wikiquote.org/wiki/A_Knight%27s_Tale"
+    },
+    {
+      "text": "We let the fear of our discovery stop us from doing what is right. No more!",
+      "speaker": "T'Challa",
+      "movie": "Black Panther",
+      "year": 2018,
+      "source_url": "https://en.wikiquote.org/wiki/Black_Panther_(film)"
     }
   ],
-  "total": 72
+  "total": 82
 }
