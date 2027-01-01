@@ -169,7 +169,7 @@ class ContentAgent:
         if isinstance(raw, dict):
             content = str(raw.get("text") or raw.get("content") or "").strip()
             reference = raw.get("reference")
-            metadata = {key: raw[key] for key in ("speaker", "movie", "year") if raw.get(key) is not None}
+            metadata = {key: raw[key] for key in ("speaker", "movie", "year", "source_url") if raw.get(key) is not None}
         else:
             content = raw
             reference = None
