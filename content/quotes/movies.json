@@ -573,7 +573,49 @@
       "movie": "Black Panther",
       "year": 2018,
       "source_url": "https://en.wikiquote.org/wiki/Black_Panther_(film)"
+    },
+    {
+      "text": "Whatever you end up doing, love it.",
+      "speaker": "Alfredo",
+      "movie": "Cinema Paradiso",
+      "year": 1988,
+      "source_url": "https://en.wikiquote.org/wiki/Nuovo_cinema_Paradiso"
+    },
+    {
+      "text": "First learn balance. Balance good, karate good, everything good.",
+      "speaker": "Mr. Hideo Miyagi",
+      "movie": "The Karate Kid",
+      "year": 1984,
+      "source_url": "https://en.wikiquote.org/wiki/The_Karate_Kid"
+    },
+    {
+      "text": "A small measure of peace, that we all seek, and few of us ever find.",
+      "speaker": "Simon Graham",
+      "movie": "The Last Samurai",
+      "year": 2003,
+      "source_url": "https://en.wikiquote.org/wiki/The_Last_Samurai"
+    },
+    {
+      "text": "Every time something goes wrong, the world forgets why we fly.",
+      "speaker": "Teddy Sanders",
+      "movie": "The Martian",
+      "year": 2015,
+      "source_url": "https://en.wikiquote.org/wiki/The_Martian_(film)"
+    },
+    {
+      "text": "One person struggles, we all struggle. One person triumphs, we all triumph.",
+      "speaker": "Jason Lyle",
+      "movie": "Coach Carter",
+      "year": 2005,
+      "source_url": "https://en.wikiquote.org/wiki/Coach_Carter"
+    },
+    {
+      "text": "When life knocks you down, you could choose whether or not to get back up.",
+      "speaker": "Mr. Han",
+      "movie": "The Karate Kid",
+      "year": 2010,
+      "source_url": "https://en.wikiquote.org/wiki/The_Karate_Kid_(2010_film)"
     }
   ],
-  "total": 82
+  "total": 88
 }
