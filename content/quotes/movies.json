@@ -398,7 +398,112 @@
       "movie": "Life of Pi",
       "year": 2012,
       "source_url": "https://en.wikiquote.org/wiki/Life_of_Pi_(film)"
+    },
+    {
+      "text": "Love is the one thing that transcends time and space.",
+      "speaker": "Amelia Brand",
+      "movie": "Interstellar",
+      "year": 2014,
+      "source_url": "https://en.wikiquote.org/wiki/Interstellar_(film)"
+    },
+    {
+      "text": "It is not our abilities that show us what we truly are. It is our choices.",
+      "speaker": "Albus Dumbledore",
+      "movie": "Harry Potter and the Chamber of Secrets",
+      "year": 2002,
+      "source_url": "https://en.wikiquote.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)"
+    },
+    {
+      "text": "I can only show you the door. You have to walk through it.",
+      "speaker": "Morpheus",
+      "movie": "The Matrix",
+      "year": 1999,
+      "source_url": "https://en.wikiquote.org/wiki/The_Matrix_(film)"
+    },
+    {
+      "text": "Have courage, and be kind.",
+      "speaker": "Ella's Mother",
+      "movie": "Cinderella",
+      "year": 2015,
+      "source_url": "https://en.wikiquote.org/wiki/Cinderella_(2015_film)"
+    },
+    {
+      "text": "Life could be wonderful if people would leave you alone.",
+      "speaker": "Hannah",
+      "movie": "The Great Dictator",
+      "year": 1940,
+      "source_url": "https://en.wikiquote.org/wiki/The_Great_Dictator_(film)"
+    },
+    {
+      "text": "It's better to help people than garden gnomes.",
+      "speaker": "Amélie Poulain",
+      "movie": "Amélie",
+      "year": 2001,
+      "source_url": "https://en.wikiquote.org/wiki/Am%C3%A9lie"
+    },
+    {
+      "text": "Pain reminds you the joy you felt was real.",
+      "speaker": "Luv",
+      "movie": "Blade Runner 2049",
+      "year": 2017,
+      "source_url": "https://en.wikiquote.org/wiki/Blade_Runner_2049"
+    },
+    {
+      "text": "How tragic that man can never realize how beautiful life is until he is face to face with death.",
+      "speaker": "Novelist",
+      "movie": "Ikiru",
+      "year": 1952,
+      "source_url": "https://en.wikiquote.org/wiki/Ikiru"
+    },
+    {
+      "text": "I think about all of us.",
+      "speaker": "Paul Edgecomb",
+      "movie": "The Green Mile",
+      "year": 1999,
+      "source_url": "https://en.wikiquote.org/wiki/The_Green_Mile_(film)"
+    },
+    {
+      "text": "I still believe in paradise.",
+      "speaker": "Richard",
+      "movie": "The Beach",
+      "year": 2000,
+      "source_url": "https://en.wikiquote.org/wiki/The_Beach_(film)"
+    },
+    {
+      "text": "Desiring a thing cannot make you have it.",
+      "speaker": "Jim Bennett",
+      "movie": "The Gambler",
+      "year": 2014,
+      "source_url": "https://en.wikiquote.org/wiki/The_Gambler_(2014_film)"
+    },
+    {
+      "text": "You can be as mad as a mad dog at the way things went. But when it comes to the end, you have to let go.",
+      "speaker": "Captain Mike",
+      "movie": "The Curious Case of Benjamin Button",
+      "year": 2008,
+      "source_url": "https://en.wikiquote.org/wiki/The_Curious_Case_of_Benjamin_Button_(film)"
+    },
+    {
+      "text": "Some things are worth fighting for.",
+      "speaker": "William Wallace",
+      "movie": "Braveheart",
+      "year": 1995,
+      "source_url": "https://en.wikiquote.org/wiki/Braveheart"
+    },
+    {
+      "text": "The only way out is together.",
+      "speaker": "Tagline",
+      "movie": "Warfare",
+      "year": 2025,
+      "source_url": "https://en.wikiquote.org/wiki/Warfare_(film)"
+    },
+    {
+      "text": "The world, the place you live in is the sick place.",
+      "speaker": "Christof",
+      "movie": "The Truman Show",
+      "year": 1998,
+      "source_url": "https://en.wikiquote.org/wiki/The_Truman_Show"
     }
   ],
-  "total": 57
+  "total": 72
 }
