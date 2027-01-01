@@ -930,7 +930,28 @@
       "movie": "The World's Fastest Indian",
       "year": 2005,
       "source_url": "https://en.wikiquote.org/wiki/The_World%27s_Fastest_Indian"
+    },
+    {
+      "text": "Whenever I despair, I remember that the way of truth and love has always won.",
+      "speaker": "Mohandas Karamchand Gandhi",
+      "movie": "Gandhi",
+      "year": 1982,
+      "source_url": "https://en.wikiquote.org/wiki/Gandhi_(film)"
+    },
+    {
+      "text": "Pursue excellence, and success will follow.",
+      "speaker": "Ranchoddas Chanchad",
+      "movie": "3 Idiots",
+      "year": 2009,
+      "source_url": "https://en.wikiquote.org/wiki/3_Idiots"
+    },
+    {
+      "text": "If might is right, then love has no place in the world.",
+      "speaker": "Father Gabriel",
+      "movie": "The Mission",
+      "year": 1986,
+      "source_url": "https://en.wikiquote.org/wiki/The_Mission_(1986_film)"
     }
   ],
-  "total": 133
+  "total": 136
 }
