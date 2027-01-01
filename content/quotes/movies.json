@@ -181,7 +181,63 @@
       "movie": "Hitch",
       "year": 2005,
       "source_url": "https://www.soulveda.com/happiness/why-do-we-fall-bruce-so-that-we-can-learn-to-pick-ourselves-up-movie-quotes-that-inspire/amp"
+    },
+    {
+      "text": "No matter how the wind howls, the mountain cannot bow to it.",
+      "speaker": "The Emperor of China",
+      "movie": "Mulan",
+      "year": 1998,
+      "source_url": "https://news.disney.com/mulan-quotes"
+    },
+    {
+      "text": "All we have to decide is what to do with the time that is given to us.",
+      "speaker": "Gandalf",
+      "movie": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "source_url": "https://www.imdb.com/title/tt0120737/quotes?item=qt0446039"
+    },
+    {
+      "text": "You either die a hero, or you live long enough to see yourself become the villain.",
+      "speaker": "Harvey Dent",
+      "movie": "The Dark Knight",
+      "year": 2008,
+      "source_url": "https://en.wikiquote.org/wiki/The_Dark_Knight"
+    },
+    {
+      "text": "The night is darkest just before the dawn.",
+      "speaker": "Harvey Dent",
+      "movie": "The Dark Knight",
+      "year": 2008,
+      "source_url": "https://en.wikiquote.org/wiki/The_Dark_Knight"
+    },
+    {
+      "text": "Oh yes, the past can hurt. But from the way I see it, you can either run from it, or learn from it.",
+      "speaker": "Rafiki",
+      "movie": "The Lion King",
+      "year": 1994,
+      "source_url": "https://news.disney.com/the-most-important-quotes-from-the-lion-king-according-to-you"
+    },
+    {
+      "text": "We accept the love we think we deserve.",
+      "speaker": "Charlie",
+      "movie": "The Perks of Being a Wallflower",
+      "year": 2012,
+      "source_url": "https://www.imdb.com/title/tt1659337/characters/nm0503567/"
+    },
+    {
+      "text": "The flower that blooms in adversity is the most rare and beautiful of all.",
+      "speaker": "The Emperor of China",
+      "movie": "Mulan",
+      "year": 1998,
+      "source_url": "https://www.imdb.com/title/tt0120762/quotes"
+    },
+    {
+      "text": "Even the smallest person can change the course of the future.",
+      "speaker": "Galadriel",
+      "movie": "The Lord of the Rings: The Fellowship of the Ring",
+      "year": 2001,
+      "source_url": "https://citizenside.com/entertainment/best-movie-quotes/"
     }
   ],
-  "total": 26
+  "total": 34
 }
