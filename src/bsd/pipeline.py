@@ -69,7 +69,7 @@ def image_post(slot, history, folder):
     post={'slot':slot,'category':category,'content':content,'content_index':i,
           'visual_theme':agent._pick_visual_theme(category,content)}
     if isinstance(raw, dict):
-        for key in ('speaker','movie','year'):
+        for key in ('speaker','movie','year','source_url'):
             if raw.get(key) is not None:
                 post[key]=raw[key]
     return post
