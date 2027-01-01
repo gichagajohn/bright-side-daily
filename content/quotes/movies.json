@@ -615,7 +615,56 @@
       "movie": "The Karate Kid",
       "year": 2010,
       "source_url": "https://en.wikiquote.org/wiki/The_Karate_Kid_(2010_film)"
+    },
+    {
+      "text": "Courage sometimes skips a generation.",
+      "speaker": "Charlotte Phelan",
+      "movie": "The Help",
+      "year": 2011,
+      "source_url": "https://en.wikiquote.org/wiki/The_Help_(film)"
+    },
+    {
+      "text": "If we don't come together right now, we too will be destroyed.",
+      "speaker": "Coach Boone",
+      "movie": "Remember the Titans",
+      "year": 2000,
+      "source_url": "https://en.wikiquote.org/wiki/Remember_the_Titans"
+    },
+    {
+      "text": "You just gotta listen inside.",
+      "speaker": "Freida Riley",
+      "movie": "October Sky",
+      "year": 1999,
+      "source_url": "https://en.wikiquote.org/wiki/October_Sky"
+    },
+    {
+      "text": "Don't ever let someone tell you, you can't do something.",
+      "speaker": "Chris Gardner",
+      "movie": "The Pursuit of Happyness",
+      "year": 2006,
+      "source_url": "https://en.wikiquote.org/wiki/The_Pursuit_of_Happyness"
+    },
+    {
+      "text": "It's not your fault.",
+      "speaker": "Sean Maguire",
+      "movie": "Good Will Hunting",
+      "year": 1997,
+      "source_url": "https://en.wikiquote.org/wiki/Good_Will_Hunting"
+    },
+    {
+      "text": "I have known my first untroubled sleep in many years.",
+      "speaker": "Nathan Algren",
+      "movie": "The Last Samurai",
+      "year": 2003,
+      "source_url": "https://en.wikiquote.org/wiki/The_Last_Samurai"
+    },
+    {
+      "text": "You is kind. You is smart. You is important.",
+      "speaker": "Aibileen Clark",
+      "movie": "The Help",
+      "year": 2011,
+      "source_url": "https://en.wikiquote.org/wiki/The_Help_(film)"
     }
   ],
-  "total": 88
+  "total": 95
 }
