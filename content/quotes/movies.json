@@ -755,7 +755,42 @@
       "movie": "The Green Mile",
       "year": 1999,
       "source_url": "https://en.wikiquote.org/wiki/The_Green_Mile_(film)"
+    },
+    {
+      "text": "The secret impresses no one. The trick you use it for is everything.",
+      "speaker": "Alfred Borden",
+      "movie": "The Prestige",
+      "year": 2006,
+      "source_url": "https://en.wikiquote.org/wiki/The_Prestige_(film)"
+    },
+    {
+      "text": "There are days that define your story beyond your life.",
+      "speaker": "Dr. Louise Banks",
+      "movie": "Arrival",
+      "year": 2016,
+      "source_url": "https://en.wikiquote.org/wiki/Arrival_(film)"
+    },
+    {
+      "text": "There are always people you care about. You just don't realize how much until they're gone.",
+      "speaker": "Bruce Wayne",
+      "movie": "The Dark Knight Rises",
+      "year": 2012,
+      "source_url": "https://en.wikiquote.org/wiki/The_Dark_Knight_Rises"
+    },
+    {
+      "text": "Sometimes I wish I had a thousand lifetimes.",
+      "speaker": "Rita Hanson",
+      "movie": "Groundhog Day",
+      "year": 1993,
+      "source_url": "https://en.wikiquote.org/wiki/Groundhog_Day"
+    },
+    {
+      "text": "You don't know about real loss, because that only occurs when you've loved something more than you love yourself.",
+      "speaker": "Sean Maguire",
+      "movie": "Good Will Hunting",
+      "year": 1997,
+      "source_url": "https://en.wikiquote.org/wiki/Good_Will_Hunting"
     }
   ],
-  "total": 108
+  "total": 113
 }
