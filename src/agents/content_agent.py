@@ -31,6 +31,8 @@ SLOT_CATEGORY = {
     "afternoon_wisdom": "positive_life_quotes",
     "gratitude_moment": "gratitude_quotes",
     "night_inspiration": "motivational_quotes",
+    "movie_wisdom": "cinematic_quotes",
+    "cinematic_reflections": "cinematic_quotes",
     "relatable_meme": "relatable_quotes",
 }
 
@@ -40,6 +42,7 @@ CATEGORY_FILE = {
     "self_improvement_quotes": CONTENT_DIR / "quotes" / "self_improvement.json",
     "gratitude_quotes": CONTENT_DIR / "quotes" / "gratitude.json",
     "encouragement_quotes": CONTENT_DIR / "quotes" / "encouragement.json",
+    "cinematic_quotes": CONTENT_DIR / "quotes" / "movies.json",
     "meme_captions": CONTENT_DIR / "memes" / "captions.json",
     "engagement_questions": CONTENT_DIR / "questions" / "engagement.json",
     "bible_quotes": CONTENT_DIR / "bible" / "verses.json",
@@ -53,6 +56,7 @@ DEFAULT_WEIGHTS = {
     "self_improvement_quotes": 1.0,
     "gratitude_quotes": 1.0,
     "encouragement_quotes": 1.0,
+    "cinematic_quotes": 1.0,
     "meme_captions": 1.0,
     "engagement_questions": 1.0,
     "bible_quotes": 1.0,
@@ -165,9 +169,11 @@ class ContentAgent:
         if isinstance(raw, dict):
             content = str(raw.get("text") or raw.get("content") or "").strip()
             reference = raw.get("reference")
+            metadata = {key: raw[key] for key in ("speaker", "movie", "year") if raw.get(key) is not None}
         else:
             content = raw
             reference = None
+            metadata = {}
 
         # Mark as posted
         self.state["posted"].setdefault(category, [])
@@ -192,6 +198,7 @@ class ContentAgent:
 
         if reference:
             post["reference"] = reference
+        post.update(metadata)
 
         return post
 
@@ -241,6 +248,13 @@ class ContentAgent:
             "lighthouse in stormy sea",
             "caterpillar becoming butterfly illustration",
             "lone hiker emerging from a dense forest",
+        ],
+        "cinematic_quotes": [
+            "moody cinematic city street at dusk with reflections",
+            "solitary silhouette facing a vast dramatic landscape",
+            "quiet road disappearing into mist at twilight",
+            "cinematic window light in a dark empty room",
+            "rain falling on a city skyline at night",
         ],
         "meme_captions": [
             "cute dog with confused expression",
