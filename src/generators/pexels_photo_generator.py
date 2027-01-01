@@ -22,6 +22,7 @@ CATEGORY_QUERIES = {
     "meme_captions": ["funny confused dog", "funny cat expression", "tired office worker", "person making funny face"],
     "engagement_questions": ["friends talking coffee table", "colorful speech bubbles", "people having conversation"],
     "bible_quotes": ["open Bible sunlight window", "hands holding Bible sunrise", "peaceful church window golden light", "candle beside open Bible"],
+    "cinematic_quotes": ["cinematic empty street at night", "silhouette against dramatic sunset", "rainy city reflections cinematic photography", "misty road through mountains cinematic", "dramatic light through an empty theatre"],
 }
 
 # Each category has its own visual identity.
@@ -64,6 +65,7 @@ CATEGORY_STYLES = {
     "meme_captions": "playful",
     "engagement_questions": "playful",
     "bible_quotes": "elegant",
+    "cinematic_quotes": "elegant",
 }
 
 
@@ -153,6 +155,11 @@ class PexelsPhotoGenerator:
 
         if not caption:
             raise ValueError("Empty image caption")
+        attribution = ""
+        if post.get("speaker") and post.get("movie"):
+            attribution = "— {}, {}".format(post.get("speaker"), post.get("movie"))
+            if post.get("year"):
+                attribution += " ({})".format(post.get("year"))
         # Pixel-measured layout: never truncate a verse or overflow the card.
         for size in range(font_size, 27, -2):
             font = self._font(style_name, size, bold=True)
@@ -170,7 +177,7 @@ class PexelsPhotoGenerator:
                         current = trial
                 lines.append(current)
             line_height = size + 12
-            box_height = len(lines) * line_height + 80
+            box_height = len(lines) * line_height + (130 if attribution else 80)
             if box_height <= 850:
                 break
         else:
@@ -194,6 +201,14 @@ class PexelsPhotoGenerator:
             )
             y += line_height
 
+        if attribution:
+            attribution_font = self._font(style_name, 24, bold=False)
+            if draw.textbbox((0, 0), attribution, font=attribution_font)[2] > 920:
+                attribution_font = self._font(style_name, 20, bold=False)
+            if draw.textbbox((0, 0), attribution, font=attribution_font)[2] > 920:
+                raise ValueError("Movie attribution cannot fit safely; publication withheld")
+            self._draw_centered(draw, attribution, y + 18, attribution_font, style["fill"], style["stroke"])
+
         # Category label gives every type a clear visual identity.
         labels = {
             "motivational_quotes": "DAILY MOTIVATION",
@@ -204,6 +219,7 @@ class PexelsPhotoGenerator:
             "meme_captions": "DAILY HUMOR",
             "engagement_questions": "QUESTION OF THE DAY",
             "bible_quotes": "WORLD ENCOURAGEMENT",
+            "cinematic_quotes": "CINEMATIC WISDOM",
         }
         label = labels.get(category, "BRIGHT SIDE DAILY")
         label_font = self._font(style_name, 25, bold=True)
