@@ -1126,7 +1126,28 @@
       "movie": "The Bridge on the River Kwai",
       "year": 1957,
       "source_url": "https://en.wikiquote.org/wiki/The_Bridge_on_the_River_Kwai"
+    },
+    {
+      "text": "I forgot to live by what I learned from it.",
+      "speaker": "Eli",
+      "movie": "The Book of Eli",
+      "year": 2010,
+      "source_url": "https://en.wikiquote.org/wiki/The_Book_of_Eli"
+    },
+    {
+      "text": "The smaller the mess, the easier it is for me to clean up.",
+      "speaker": "Michael Clayton",
+      "movie": "Michael Clayton",
+      "year": 2007,
+      "source_url": "https://en.wikiquote.org/wiki/Michael_Clayton"
+    },
+    {
+      "text": "Seek the truth, to find it, to live it.",
+      "speaker": "Jake Tyler Brigance",
+      "movie": "A Time to Kill",
+      "year": 1996,
+      "source_url": "https://en.wikiquote.org/wiki/A_Time_to_Kill_(film)"
     }
   ],
-  "total": 161
+  "total": 164
 }
