@@ -790,7 +790,35 @@
       "movie": "Good Will Hunting",
       "year": 1997,
       "source_url": "https://en.wikiquote.org/wiki/Good_Will_Hunting"
+    },
+    {
+      "text": "No one ever made a difference by being like everyone else.",
+      "speaker": "P. T. Barnum",
+      "movie": "The Greatest Showman",
+      "year": 2017,
+      "source_url": "https://en.wikiquote.org/wiki/The_Greatest_Showman"
+    },
+    {
+      "text": "You don't need everyone to love you. Just a few good people.",
+      "speaker": "Charity Barnum",
+      "movie": "The Greatest Showman",
+      "year": 2017,
+      "source_url": "https://en.wikiquote.org/wiki/The_Greatest_Showman"
+    },
+    {
+      "text": "While there is life, there is hope.",
+      "speaker": "Stephen Hawking",
+      "movie": "The Theory of Everything",
+      "year": 2014,
+      "source_url": "https://en.wikiquote.org/wiki/The_Theory_of_Everything_(2014_film)"
+    },
+    {
+      "text": "Nothing is more necessary than the unnecessary.",
+      "speaker": "Eliseo",
+      "movie": "Life Is Beautiful",
+      "year": 1997,
+      "source_url": "https://en.wikiquote.org/wiki/Life_Is_Beautiful"
     }
   ],
-  "total": 113
+  "total": 117
 }
