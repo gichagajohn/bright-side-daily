@@ -136,7 +136,9 @@ class ContentAgent:
 
     def _check_low_inventory(self, category: str):
         remaining = self._get_remaining(category)
-        if len(remaining) < LOW_THRESHOLD:
+        # Cinematic quotes are a finite, curated library shared by two daily slots.
+        # Keep every unused quote in rotation; only reset after the pool is exhausted.
+        if category != "cinematic_quotes" and len(remaining) < LOW_THRESHOLD:
             print(f"⚠️  Low inventory for {category} ({len(remaining)} left). Triggering regeneration...")
             self._regenerate_category(category)
 
