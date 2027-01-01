@@ -1,13 +1,6 @@
 {
   "items": [
     {
-      "text": "Courage, dear heart.",
-      "speaker": "Aslan",
-      "movie": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
-      "year": 2010,
-      "source_url": "https://quoteoffame.com/blog/inspirational-movie-quotes-motivational-lines-to-live-by/"
-    },
-    {
       "text": "You have been my friend. That in itself is a tremendous thing.",
       "speaker": "Charlotte",
       "movie": "Charlotte's Web",
@@ -131,13 +124,6 @@
       "speaker": "Yoda",
       "movie": "Star Wars: Episode V – The Empire Strikes Back",
       "year": 1980,
-      "source_url": "https://thoughtcatalog.com/josh-lezmi/2025/06/need-a-lift-revisit-the-40-most-inspirational-movie-quotes-of-all-time/"
-    },
-    {
-      "text": "You are who you choose to be.",
-      "speaker": "Hogarth Hughes",
-      "movie": "The Iron Giant",
-      "year": 1999,
       "source_url": "https://thoughtcatalog.com/josh-lezmi/2025/06/need-a-lift-revisit-the-40-most-inspirational-movie-quotes-of-all-time/"
     },
     {
@@ -272,13 +258,6 @@
       "movie": "Stalker",
       "year": 1979,
       "source_url": "https://en.wikiquote.org/wiki/Stalker_(1979_film)"
-    },
-    {
-      "text": "You're not perfect, sport.",
-      "speaker": "Sean Maguire",
-      "movie": "Good Will Hunting",
-      "year": 1997,
-      "source_url": "https://en.wikiquote.org/wiki/Good_Will_Hunting"
     },
     {
       "text": "Once you're a parent, you're the ghost of your children's future.",
@@ -519,13 +498,6 @@
       "source_url": "https://en.wikiquote.org/wiki/The_NeverEnding_Story_(film)"
     },
     {
-      "text": "My job was to give them faith in their own voice.",
-      "speaker": "Lionel Logue",
-      "movie": "The King's Speech",
-      "year": 2010,
-      "source_url": "https://en.wikiquote.org/wiki/The_King%27s_Speech"
-    },
-    {
       "text": "You just begin. You do the math. You solve one problem.",
       "speaker": "Mark Watney",
       "movie": "The Martian",
@@ -629,13 +601,6 @@
       "movie": "The Pursuit of Happyness",
       "year": 2006,
       "source_url": "https://en.wikiquote.org/wiki/The_Pursuit_of_Happyness"
-    },
-    {
-      "text": "It's not your fault.",
-      "speaker": "Sean Maguire",
-      "movie": "Good Will Hunting",
-      "year": 1997,
-      "source_url": "https://en.wikiquote.org/wiki/Good_Will_Hunting"
     },
     {
       "text": "I have known my first untroubled sleep in many years.",
@@ -1259,6 +1224,41 @@
       "movie": "Freedom Writers",
       "year": 2007,
       "source_url": "https://en.wikiquote.org/wiki/Freedom_Writers"
+    },
+    {
+      "text": "You have to keep carrying the fire.",
+      "speaker": "The Man",
+      "movie": "The Road",
+      "year": 2009,
+      "source_url": "https://en.wikiquote.org/wiki/The_Road_(2009_film)"
+    },
+    {
+      "text": "The fire inside you.",
+      "speaker": "The Man",
+      "movie": "The Road",
+      "year": 2009,
+      "source_url": "https://en.wikiquote.org/wiki/The_Road_(2009_film)"
+    },
+    {
+      "text": "Happiness is only real when shared.",
+      "speaker": "Christopher McCandless",
+      "movie": "Into the Wild",
+      "year": 2007,
+      "source_url": "https://en.wikiquote.org/wiki/Into_the_Wild_(film)"
+    },
+    {
+      "text": "There is a natural order.",
+      "speaker": "Parker",
+      "movie": "The Way of the Gun",
+      "year": 2000,
+      "source_url": "https://en.wikiquote.org/wiki/The_Way_of_the_Gun"
+    },
+    {
+      "text": "It's not funny.",
+      "speaker": "Władysław Szpilman",
+      "movie": "The Pianist",
+      "year": 2002,
+      "source_url": "https://en.wikiquote.org/wiki/The_Pianist_(2002_film)"
     }
   ],
   "total": 180
