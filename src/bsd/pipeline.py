@@ -36,6 +36,10 @@ def image_post(slot, history, folder):
         return result
     items=agent._load_category(category)
     previous=set(agent.state.get('posted',{}).get(category,[]))
+    def item_text(item):
+        if isinstance(item, dict):
+            return str(item.get('text') or item.get('content') or '').strip()
+        return str(item).strip()
     # Duplicate protection is category-scoped and bounded. A lifetime history
     # check eventually makes a finite library unusable even when old posts are
     # no longer recent enough to matter to the audience.
@@ -47,22 +51,28 @@ def image_post(slot, history, folder):
     # First prefer items that are both unposted in the local inventory and not
     # present in the recent category history.
     indices=[i for i in range(len(items))
-             if i not in previous and digest(items[i]) not in recent_seen]
+             if i not in previous and digest(item_text(items[i])) not in recent_seen]
 
     # Once the local inventory has been traversed, rotate it without deleting
     # or rewriting durable publishing history. Older items become eligible
     # again, while the recent duplicate window remains protected.
     if not indices:
-        indices=[i for i in range(len(items)) if digest(items[i]) not in recent_seen]
+        indices=[i for i in range(len(items)) if digest(item_text(items[i])) not in recent_seen]
     if not indices:
         raise RuntimeError(
             f"Image library exhausted for {category}: all {len(items)} items "
             f"appear in the last {len(recent_history)} category posts"
         )
     i=random.choice(indices)
-    return {'slot':slot,'category':category,'content':items[i],'content_index':i,
-            'visual_theme':agent._pick_visual_theme(category,items[i])}
-
+    raw=items[i]
+    content=item_text(raw)
+    post={'slot':slot,'category':category,'content':content,'content_index':i,
+          'visual_theme':agent._pick_visual_theme(category,content)}
+    if isinstance(raw, dict):
+        for key in ('speaker','movie','year','source_url'):
+            if raw.get(key) is not None:
+                post[key]=raw[key]
+    return post
 
 def run_slot(slot, day, dry_run=True):
     started=time.monotonic();key=job_key(slot,day)
@@ -129,7 +139,12 @@ def run_slot(slot, day, dry_run=True):
             live_started=True
             payload.update(update);payload['stage']=stage
             ledger.update(key,stage,payload)
-        caption=post['content']+'\n\n#BrightSideDaily #'+post['category'].replace('_','').title()
+        attribution = ''
+        if post.get('speaker') and post.get('movie'):
+            attribution = f"\n\n— {post['speaker']}, {post['movie']}"
+            if post.get('year'):
+                attribution += f" ({post['year']})"
+        caption=post['content']+attribution+'\n\n#BrightSideDaily #'+post['category'].replace('_','').title()
         publisher=Facebook(checkpoint)
         media_id=publisher.reel(asset,caption) if slot['format']=='REELS' else publisher.photo(asset,caption)
         return {'success':True,'media_id':media_id,'job_key':key}

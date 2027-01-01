@@ -28,6 +28,11 @@
       "format": "REELS"
     },
     {
+      "name": "movie_wisdom",
+      "time": "14:00",
+      "format": "IMAGE"
+    },
+    {
       "name": "bible_world_encouragement",
       "time": "17:00",
       "format": "IMAGE"
@@ -41,6 +46,11 @@
       "name": "evening_reflection",
       "time": "19:00",
       "format": "REELS"
+    },
+    {
+      "name": "cinematic_reflections",
+      "time": "20:00",
+      "format": "IMAGE"
     },
     {
       "name": "night_inspiration",
