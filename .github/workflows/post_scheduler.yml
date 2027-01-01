@@ -7,9 +7,11 @@ on:
     - cron: '0 8 * * *'
     - cron: '0 9 * * *'
     - cron: '0 10 * * *'
+    - cron: '0 11 * * *'
     - cron: '0 14 * * *'
     - cron: '0 15 * * *'
     - cron: '0 16 * * *'
+    - cron: '0 17 * * *'
     - cron: '0 18 * * *'
   workflow_dispatch:
     inputs:
@@ -17,7 +19,7 @@ on:
         description: Slot (auto selects currently due slots)
         type: choice
         default: auto
-        options: [auto, morning_motivation, positive_quote, midday_encouragement, self_improvement, funny_meme, night_inspiration, bible_world_encouragement, engagement_question, evening_reflection]
+        options: [auto, morning_motivation, positive_quote, midday_encouragement, movie_wisdom, self_improvement, funny_meme, night_inspiration, bible_world_encouragement, engagement_question, evening_reflection, cinematic_reflections]
       story_id:
         description: Render-only story ID (ignored for live publishing)
         type: string
